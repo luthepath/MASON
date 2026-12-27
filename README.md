@@ -14,12 +14,12 @@ Excavating regolith and sintering it into interlocking bricks is the very first 
 
 Humanity is heading back to the Moon someday — let's practice laying bricks in advance :)
 
-数据与工程参考 / Data & Engineering References
-NASA (USA) — LRO LOLA DEM / WAC Imagery & MMPACT
-CNSA (China) — Tiangong Interlocking Lunar Regolith Brick Research
-ESA / DLR (Europe) — RegoLight Sintering Studies
-KARI / KICT (South Korea) — ShadowCam & Microwave Sintering
-JAXA (Japan) & ISRO (India) — Lunar South Pole Surface Missions
+### 数据与工程参考 / Data & Engineering References
+- NASA (USA) — LRO LOLA DEM / WAC Imagery & MMPACT
+- CNSA (China) — Tiangong Interlocking Lunar Regolith Brick Research
+- ESA / DLR (Europe) — RegoLight Sintering Studies
+- KARI / KICT (South Korea) — ShadowCam & Microwave Sintering
+- JAXA (Japan) & ISRO (India) — Lunar South Pole Surface Missions
 
 
 <img width="1407" height="734" alt="截屏2026-12-28 02 54 27" src="https://github.com/user-attachments/assets/b39685c0-7819-4c9c-ab4f-28603b9dffef" />
